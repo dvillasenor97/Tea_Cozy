@@ -1,0 +1,188 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+	font-family: Helvetica;
+	font-size: 22px;
+	color: seashell;
+	background-color: #6f4518;
+	opacity: 0.9;
+	margin: 0;
+  	padding: 0;
+}
+
+a {
+  color: seashell;
+  cursor: pointer;
+}
+
+h2{
+	color: #e7bc91;
+}
+
+/* Header styles */
+
+header{
+	position: fixed; 
+	background-color: #583101;
+	display: inline-flex;
+	border-bottom: 1px solid seashell;
+	height: 69px;
+	width: 100%; 
+	justify-content: space-between;
+	align-items: center;
+	z-index: 10;
+}
+
+.logo img{
+	margin-left: 10px;
+	height: 50px;
+    width: auto;
+}
+
+
+ul{
+	list-style: none;
+	text-decoration: underline;
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	margin-right: 10px;
+}
+
+/* Mission */
+
+#hero-flex{
+   padding-top: 80px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   width: 100%;
+   height: 700px;
+   overflow: hidden;
+   scroll-margin-top: 80px;
+}
+
+#hero-flex img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: auto;     /* mantiene proporción */
+  width: 1200px;
+  z-index: -1;      /* para que el texto quede encima */
+}
+
+.texto-hero{
+	background-color: #6f4518;
+	width: 1200px;
+	text-align: center;
+}
+
+/* Month products */
+
+#tea-month{
+	height: 700px;
+	width: 1000px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: 0 auto;
+	scroll-margin-top: 80px;
+}
+
+.text-month{
+	text-align: center;
+}
+
+.products{
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+}
+
+.squares{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	height: 250px;
+	width: 300px;
+	overflow: hidden;
+}
+
+.squares img{
+	height: 200px;
+	width: 300px;
+   
+}
+
+.squares p{
+	margin-top: 10px;
+}
+
+/* Locations */
+
+#locations {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   flex-direction: column;
+   width: 100%;
+   height: 500px;
+   overflow: hidden;
+   scroll-margin-top: 80px;
+}
+
+#locations img {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  height: auto;     /* mantiene proporción */
+  width: 1200px;
+  z-index: -1;      /* para que el texto quede encima */
+}
+
+#locations h2{
+	margin-bottom: 0px;
+	color: #f3d5b5;
+}
+
+.name-locations{
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	gap: 40px;
+	margin-top: 15px;
+}
+
+.name-locations div{
+	background-color: #583101;
+	opacity: 1;
+	width: 300px;
+	text-align: center;
+}
+
+/* footer */
+
+footer{
+	height: 200px;
+	display: flex;
+	justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.copyright{
+	margin-left: 20px;
+}
+
+
+
